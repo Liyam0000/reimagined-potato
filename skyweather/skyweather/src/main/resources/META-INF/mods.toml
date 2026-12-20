@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="skyweather"
+version="${mod_version}"
+displayName="SkyWeather"
+description='''
+Météo réaliste par zone : pluie, orage, brouillard, vent et turbulence.
+Expose une API (WeatherAPI) pour les mods d'aviation.
+'''
+
+[[dependencies.skyweather]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.skyweather]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
